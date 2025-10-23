@@ -1,0 +1,9 @@
+Temperature: 15°C → ❄️ Too cold!
+Temperature: 35°C → ⚠️ Too hot!
+Temperature: 29°C → ✅ Normal temperature.
+Temperature: 29°C → ✅ Normal temperature.
+Temperature: 28°C → ✅ Normal temperature.
+Temperature: 15°C → ❄️ Too cold!
+Temperature: 19°C → ❄️ Too cold!
+Temperature: 21°C → ✅ Normal temperature.
+Temperature: 19°C → ❄️ Too cold!
